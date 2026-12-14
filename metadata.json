@@ -1,0 +1,6 @@
+{
+  "name": "ICE AGE EXPLORER",
+  "description": "Discover Earth's Frozen Past — An interactive scientific simulation of Earth's glacial and interglacial periods, 3D glacier dynamics, ice sheets, paleoclimate records, and Pleistocene wildlife.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
